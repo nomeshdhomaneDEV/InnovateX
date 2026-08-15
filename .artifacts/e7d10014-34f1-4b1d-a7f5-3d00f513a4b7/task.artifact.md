@@ -1,0 +1,4 @@
+- `[x]` Create Gradle wrapper configuration
+- `[x]` Clear Gradle cache
+- `[x]` Synchronize project
+- `[x]` Rebuild project (Gradle infrastructure fixed, project has resource errors)

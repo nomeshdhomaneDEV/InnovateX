@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.nomesh.autoassist"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="33" />
+
+    <!-- Permissions for AsyncHttpClient -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <permission
+        android:name="com.nomesh.autoassist.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.nomesh.autoassist.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+
+    <application
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:debuggable="true"
+        android:extractNativeLibs="false"
+        android:label="AutoAssist"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AutoAssist" >
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.NeedHelpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.ConfirmLocationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.NearbyProvidersActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.SmartMatchActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.ProviderDetailsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.ConfirmRequestActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.TrackingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.CompletionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.RatingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.AddVehicleActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.HelpSupportActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+        <activity
+            android:name="com.nomesh.autoassist.ActivityClass.SupportRequestActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.nomesh.autoassist.androidx-startup"
+            android:exported="false" >
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+        </provider>
+    </application>
+
+</manifest>

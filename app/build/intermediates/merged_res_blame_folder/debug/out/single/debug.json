@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_provider_details.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_provider_details.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_settings.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_item_provider.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/item_provider.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_fragment_history.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_smart_match.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_smart_match.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_fragment_notification.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/fragment_notification.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_add_vehicle.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_add_vehicle.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_confirm_request.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_confirm_request.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_rating.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_rating.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_fragment_profile.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_confirm_location.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_confirm_location.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_item_vehicle.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/item_vehicle.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_login.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/drawable_circle_background.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_item_history.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_tracking.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_tracking.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_splash.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/drawable_ic_shield_person.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/drawable/ic_shield_person.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_nearby_providers.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_nearby_providers.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_completion.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_completion.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_item_notification.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_help_support.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_help_support.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/color_nav_item_color.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_need_help.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_need_help.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_support_request.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_support_request.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_fragment_home.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_activity_register.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.nomesh.autoassist.app-merged_res-4:/layout_fragment_vehicle.xml.flat",
+        "source": "com.nomesh.autoassist.app-main-6:/layout/fragment_vehicle.xml"
+    }
+]

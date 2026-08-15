@@ -1,0 +1,217 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nomesh.autoassist"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+8-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml
+10
+11    <!-- Permissions for AsyncHttpClient -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <permission
+15-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\0727e35ddcdc8de4df2ed1acb80a64e1\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.nomesh.autoassist.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\0727e35ddcdc8de4df2ed1acb80a64e1\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\0727e35ddcdc8de4df2ed1acb80a64e1\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.nomesh.autoassist.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\0727e35ddcdc8de4df2ed1acb80a64e1\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\0727e35ddcdc8de4df2ed1acb80a64e1\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:9:5-42:19
+22        android:allowBackup="true"
+22-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\0727e35ddcdc8de4df2ed1acb80a64e1\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:label="AutoAssist"
+26-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:11:9-35
+27        android:supportsRtl="true"
+27-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:12:9-35
+28        android:theme="@style/Theme.AutoAssist" >
+28-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:13:9-48
+29        <activity
+29-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:15:9-23:20
+30            android:name="com.nomesh.autoassist.ActivityClass.SplashActivity"
+30-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:16:13-57
+31            android:exported="true"
+31-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:17:13-36
+32            android:theme="@style/Theme.AutoAssist.NoActionBar" >
+32-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:18:13-64
+33            <intent-filter>
+33-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:19:13-22:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:20:17-69
+34-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:20:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:21:17-77
+36-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:21:27-74
+37            </intent-filter>
+38        </activity>
+39        <activity
+39-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:25:9-141
+40            android:name="com.nomesh.autoassist.ActivityClass.LoginActivity"
+40-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:25:19-62
+41            android:exported="false"
+41-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:25:63-87
+42            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+42-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:25:88-139
+43        <activity
+43-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:26:9-144
+44            android:name="com.nomesh.autoassist.ActivityClass.RegisterActivity"
+44-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:26:19-65
+45            android:exported="false"
+45-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:26:66-90
+46            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+46-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:26:91-142
+47        <activity
+47-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:27:9-140
+48            android:name="com.nomesh.autoassist.ActivityClass.MainActivity"
+48-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:27:19-61
+49            android:exported="false"
+49-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:27:62-86
+50            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+50-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:27:87-138
+51        <activity
+51-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:28:9-144
+52            android:name="com.nomesh.autoassist.ActivityClass.NeedHelpActivity"
+52-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:28:19-65
+53            android:exported="false"
+53-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:28:66-90
+54            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+54-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:28:91-142
+55        <activity
+55-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:29:9-151
+56            android:name="com.nomesh.autoassist.ActivityClass.ConfirmLocationActivity"
+56-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:29:19-72
+57            android:exported="false"
+57-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:29:73-97
+58            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+58-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:29:98-149
+59        <activity
+59-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:30:9-151
+60            android:name="com.nomesh.autoassist.ActivityClass.NearbyProvidersActivity"
+60-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:30:19-72
+61            android:exported="false"
+61-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:30:73-97
+62            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+62-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:30:98-149
+63        <activity
+63-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:31:9-146
+64            android:name="com.nomesh.autoassist.ActivityClass.SmartMatchActivity"
+64-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:31:19-67
+65            android:exported="false"
+65-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:31:68-92
+66            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+66-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:31:93-144
+67        <activity
+67-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:32:9-151
+68            android:name="com.nomesh.autoassist.ActivityClass.ProviderDetailsActivity"
+68-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:32:19-72
+69            android:exported="false"
+69-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:32:73-97
+70            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+70-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:32:98-149
+71        <activity
+71-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:33:9-150
+72            android:name="com.nomesh.autoassist.ActivityClass.ConfirmRequestActivity"
+72-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:33:19-71
+73            android:exported="false"
+73-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:33:72-96
+74            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+74-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:33:97-148
+75        <activity
+75-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:34:9-144
+76            android:name="com.nomesh.autoassist.ActivityClass.TrackingActivity"
+76-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:34:19-65
+77            android:exported="false"
+77-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:34:66-90
+78            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+78-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:34:91-142
+79        <activity
+79-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:35:9-146
+80            android:name="com.nomesh.autoassist.ActivityClass.CompletionActivity"
+80-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:35:19-67
+81            android:exported="false"
+81-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:35:68-92
+82            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+82-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:35:93-144
+83        <activity
+83-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:36:9-142
+84            android:name="com.nomesh.autoassist.ActivityClass.RatingActivity"
+84-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:36:19-63
+85            android:exported="false"
+85-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:36:64-88
+86            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+86-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:36:89-140
+87        <activity
+87-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:37:9-146
+88            android:name="com.nomesh.autoassist.ActivityClass.AddVehicleActivity"
+88-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:37:19-67
+89            android:exported="false"
+89-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:37:68-92
+90            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+90-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:37:93-144
+91        <activity
+91-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:38:9-144
+92            android:name="com.nomesh.autoassist.ActivityClass.SettingsActivity"
+92-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:38:19-65
+93            android:exported="false"
+93-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:38:66-90
+94            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+94-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:38:91-142
+95        <activity
+95-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:39:9-147
+96            android:name="com.nomesh.autoassist.ActivityClass.HelpSupportActivity"
+96-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:39:19-68
+97            android:exported="false"
+97-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:39:69-93
+98            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+98-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:39:94-145
+99        <activity
+99-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:40:9-150
+100            android:name="com.nomesh.autoassist.ActivityClass.SupportRequestActivity"
+100-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:40:19-71
+101            android:exported="false"
+101-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:40:72-96
+102            android:theme="@style/Theme.AutoAssist.NoActionBar" />
+102-->C:\AutoAssist-Complete-Project\android\app\src\main\AndroidManifest.xml:40:97-148
+103
+104        <provider
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\422800370d88681b97d8a29879aadaa7\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+105            android:name="androidx.startup.InitializationProvider"
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\422800370d88681b97d8a29879aadaa7\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+106            android:authorities="com.nomesh.autoassist.androidx-startup"
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\422800370d88681b97d8a29879aadaa7\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+107            android:exported="false" >
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\422800370d88681b97d8a29879aadaa7\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+108            <meta-data
+108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\422800370d88681b97d8a29879aadaa7\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+109                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+109-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\422800370d88681b97d8a29879aadaa7\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+110                android:value="androidx.startup" />
+110-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\422800370d88681b97d8a29879aadaa7\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+111            <meta-data
+111-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\hp\.gradle\caches\transforms-3\a6cc2bb92460195c72f6f4263c068b0d\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+112                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+112-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\hp\.gradle\caches\transforms-3\a6cc2bb92460195c72f6f4263c068b0d\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+113                android:value="androidx.startup" />
+113-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\hp\.gradle\caches\transforms-3\a6cc2bb92460195c72f6f4263c068b0d\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+114        </provider>
+115    </application>
+116
+117</manifest>

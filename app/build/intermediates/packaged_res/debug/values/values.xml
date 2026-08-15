@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AutoAssist" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#0F172A</item>
+        <item name="colorPrimaryVariant">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#14B8A6</item>
+        <item name="colorSecondaryVariant">#0F766E</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+    <style name="Theme.AutoAssist" parent="Base.Theme.AutoAssist"/>
+    <style name="Theme.AutoAssist.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F172A</item>
+        <item name="colorPrimaryVariant">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#14B8A6</item>
+    </style>
+</resources>
