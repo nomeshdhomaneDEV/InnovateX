@@ -1,32 +1,32 @@
-# Repair Corrupt Gradle Configuration
+# Fix Resource Errors and Build Failures
 
-The user reports that Gradle is "corrupt". Investigation shows that the Gradle wrapper files (`gradle/` directory, `gradlew`, `gradlew.bat`) are missing from the project root. This causes the IDE to use a default Gradle version (likely 9.3.0) which is incompatible with the project's Android Gradle Plugin (AGP) version (8.0.2), leading to "Unable to find method" errors.
+I will fix the resource errors that are preventing the app from building.
 
 ## Proposed Changes
 
-### [Component Name] Gradle Wrapper Restoration
+### [Component Name] Layout Fixes
 
-I will restore the Gradle wrapper files to ensure the project uses the correct Gradle version.
+#### [MODIFY] [activity_login.xml](file:///C:/AutoAssist-Complete-Project/android/app/src/main/res/layout/activity_login.xml)
+- Change `android:layout_marginTop="auto"` to `android:layout_marginTop="32dp"` and add a `Space` with `layout_weight="1"` to push the footer to the bottom.
 
-#### [NEW] [gradle-wrapper.properties](file:///C:/AutoAssist-Complete-Project/android/gradle/wrapper/gradle-wrapper.properties)
-Create the wrapper configuration file pointing to Gradle 8.0, which is compatible with AGP 8.0.2.
+#### [MODIFY] [fragment_home.xml](file:///C:/AutoAssist-Complete-Project/android/app/src/main/res/layout/fragment_home.xml)
+- Remove `android:justifyContent="space-between"` as it's not supported in `LinearLayout`.
 
-#### [NEW] [gradlew](file:///C:/AutoAssist-Complete-Project/android/gradlew)
-Create the Gradle wrapper shell script.
+#### [MODIFY] [activity_support_request.xml](file:///C:/AutoAssist-Complete-Project/android/app/src/main/res/layout/activity_support_request.xml)
+- Change `@drawable/edittext_background` to `@drawable/edit_text_background` for consistency.
 
-#### [NEW] [gradlew.bat](file:///C:/AutoAssist-Complete-Project/android/gradlew.bat)
-Create the Gradle wrapper batch script.
+#### [MODIFY] [activity_completion.xml](file:///C:/AutoAssist-Complete-Project/android/app/src/main/res/layout/activity_completion.xml), [fragment_profile.xml](file:///C:/AutoAssist-Complete-Project/android/app/src/main/res/layout/fragment_profile.xml), [item_history.xml](file:///C:/AutoAssist-Complete-Project/android/app/src/main/res/layout/item_history.xml)
+- Replace private `@android:drawable/ic_menu_build` with public `@android:drawable/ic_menu_preferences` or a suitable alternative.
 
-### [Component Name] Cache Cleanup
+### [Component Name] Drawable Resources
 
-#### [DELETE] [.gradle/](file:///C:/AutoAssist-Complete-Project/android/.gradle/)
-I will remove the local `.gradle` cache directory to resolve any potential "corruption" in the local cache.
+#### [NEW] [edit_text_background.xml](file:///C:/AutoAssist-Complete-Project/android/app/src/main/res/drawable/edit_text_background.xml)
+Create a rounded rectangle background for input fields.
 
 ## Verification Plan
 
 ### Automated Tests
-- Run `gradle_sync` to verify that the IDE can now synchronize the project using the newly defined Gradle wrapper.
-- Run `gradle_build` (specifically `assembleDebug`) to verify that the project builds successfully.
+- Run `gradle_build` (specifically `assembleDebug`) to verify that all resource linking errors are resolved.
 
 ### Manual Verification
-- Confirm with the user that the "Gradle is corrupt" error message has disappeared.
+- Verify the layout appearance in the IDE's layout preview (if possible).
